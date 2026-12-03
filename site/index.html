@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo Sweep: go through your Nextcloud photos one at a time</title>
+<meta name="description" content="Photo Sweep turns tidying a big Nextcloud photo library into something you can finish: pick a month, keep or delete one photo at a time, then confirm once. Open source, no account, no analytics.">
+<meta property="og:title" content="Photo Sweep">
+<meta property="og:description" content="Go through your Nextcloud photos one at a time, month by month, keeping or deleting each one.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://photosweep.mgopee.me/">
+<meta property="og:image" content="https://photosweep.mgopee.me/img/web.webp">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://photosweep.mgopee.me/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/icon.png" alt="" width="32" height="32">Photo Sweep</a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#get">Get it</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/Nissaar/photo-sweep">Source</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="pill">Open source · AGPL-3.0</span>
+      <h1>Finish sorting your photo library.</h1>
+      <p class="lead">Pick a month, judge one photo at a time, and confirm once at the end. Photo Sweep is a Nextcloud app with an Android client. It works on your own server, with no account and no analytics.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://apps.nextcloud.com/apps/photosweep">Nextcloud app store</a>
+        <a class="btn" href="https://github.com/Nissaar/photo-sweep/releases">Android APK</a>
+      </div>
+    </div>
+    <img class="shot" src="img/web.webp" width="1280" height="651" alt="The Photo Sweep month picker inside Nextcloud">
+  </div>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Pick a month</h3><p>Photos are grouped by the date they were taken, so thirty thousand photos become a list of months, not one impossible pile.</p></div>
+      <div class="card"><h3>2. Keep or delete</h3><p>Swipe, use the buttons or press the arrow keys. Videos play in place. Undo steps back.</p></div>
+      <div class="card"><h3>3. Review, then confirm</h3><p>Nothing is touched while you swipe. One review screen shows everything marked for deletion, and it is the only screen that changes your files.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>On your phone</h2>
+    <div class="phones">
+      <figure><img class="shot" src="img/months.webp" width="540" height="1206" loading="lazy" alt="Month list with progress for each month"><figcaption>Months, with what is left in each</figcaption></figure>
+      <figure><img class="shot" src="img/deck.webp" width="540" height="1206" loading="lazy" alt="One photo with Delete and Keep buttons"><figcaption>One photo at a time</figcaption></figure>
+      <figure><img class="shot" src="img/review.webp" width="540" height="1206" loading="lazy" alt="Review screen listing photos marked for deletion"><figcaption>One review before anything is deleted</figcaption></figure>
+      <figure><img class="shot" src="img/settings.webp" width="540" height="1206" loading="lazy" alt="Settings with trash and folder deletion modes"><figcaption>Trash, or collect in a folder</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why you can trust it with your photos</h2>
+    <div class="grid two">
+      <div class="card"><h3>Two safe ways to delete</h3><p>Move to the Nextcloud trash, so your retention policy still applies, or collect files in a folder and delete them yourself. The app tells you which mode you are in.</p></div>
+      <div class="card"><h3>Nothing leaves your server</h3><p>No third-party service, no account, no analytics. The phone app talks to your Nextcloud and nothing else.</p></div>
+      <div class="card"><h3>Almost no permissions</h3><p>The Android app asks for internet access and optional biometric unlock. There is no storage, account or location access, and CI fails the build if that ever grows.</p></div>
+      <div class="card"><h3>Your login stays yours</h3><p>Sign-in uses Nextcloud's Login Flow v2 in your own browser, so your two-factor or single sign-on still applies. The phone keeps a revocable app password, encrypted with a key in the Android Keystore.</p></div>
+    </div>
+  </section>
+
+  <section id="get">
+    <h2>Get it</h2>
+    <div class="grid">
+      <div class="card"><h3>Nextcloud app</h3><p>Install <b>Photo Sweep</b> from the Nextcloud app store. It needs Nextcloud 31 to 34. <a href="https://apps.nextcloud.com/apps/photosweep">Open the listing</a>.</p></div>
+      <div class="card"><h3>Android</h3><p>Android 8 or newer. Download the signed APK from the <a href="https://github.com/Nissaar/photo-sweep/releases">GitHub releases</a>. It is not on Google Play, and an F-Droid listing has been requested.</p></div>
+      <div class="card"><h3>Source and issues</h3><p>The code is AGPL-3.0 on <a href="https://github.com/Nissaar/photo-sweep">GitHub</a>. Bug reports and ideas are welcome there.</p></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    Photo Sweep is made by <a href="https://www.mgopee.me">Nissaar Gopee</a> · <a href="privacy.html">Privacy</a> · <a href="https://github.com/Nissaar/photo-sweep/blob/main/CHANGELOG.md">What's new</a>
+  </div>
+</footer>
+</body>
+</html>

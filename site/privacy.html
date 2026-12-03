@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo Sweep privacy policy</title>
+<meta name="description" content="What data Photo Sweep, its Nextcloud app, its Android app and this website handle.">
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://photosweep.mgopee.me/privacy.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="img/icon.png" alt="" width="32" height="32">Photo Sweep</a>
+    <nav><a href="/">Home</a><a href="https://github.com/Nissaar/photo-sweep">Source</a></nav>
+  </div>
+</header>
+<main>
+<div class="wrap prose">
+  <h1>Privacy policy</h1>
+  <p class="note">Last updated 3 December 2026.</p>
+
+  <p>The short version: Photo Sweep does not collect your data. There is no developer-run server behind it, no account, no analytics, no advertising and no crash reporting. Your photos and your decisions stay on your own Nextcloud server and your own phone.</p>
+
+  <h2>The Nextcloud app</h2>
+  <ul>
+    <li>It runs inside your Nextcloud server. It reads your photo library and stores its index (dates, months, your keep and delete verdicts) in your server's database.</li>
+    <li>It makes no outgoing requests to the developer or to any third party.</li>
+    <li>What happens to deleted files follows your server's settings: the Nextcloud trash and its retention policy, or a folder you choose.</li>
+  </ul>
+
+  <h2>The Android app</h2>
+  <ul>
+    <li>It connects only to the Nextcloud server address you enter, using Nextcloud's Login Flow v2. You sign in on your own server's page in your browser, so the app never sees your real password.</li>
+    <li>The phone stores a per-device app password you can revoke in Nextcloud. It is encrypted with AES-256-GCM using a key held in the Android Keystore.</li>
+    <li>Your verdicts are queued on the phone until they are sent to your server. Cloud backup and device-to-device transfer of app data are turned off.</li>
+    <li>Declared permissions: internet, and biometric unlock if you turn it on. It does not request access to storage, accounts, contacts or location.</li>
+    <li>The app contains no analytics, advertising, tracking or crash-reporting code, and no Google Play Services or Firebase.</li>
+    <li>By default the app blocks screenshots and the recent-apps thumbnail, because the screen shows your photos. You can change that in Settings.</li>
+  </ul>
+
+  <h2>This website</h2>
+  <ul>
+    <li>It is a static site. It sets no cookies and loads no third-party scripts, fonts or trackers.</li>
+    <li>It is served by Cloudflare, which processes standard request data (such as IP address) to deliver pages and may keep short-lived, aggregated traffic statistics. The developer does not receive personal data from that.</li>
+  </ul>
+
+  <h2>Sharing and retention</h2>
+  <p>Because the developer receives no data, there is nothing to share, sell or retain. Data lives on your server and your phone, and you delete it by removing the app or revoking the device in Nextcloud.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the date above changes and the previous versions stay in the <a href="https://github.com/Nissaar/photo-sweep">project's git history</a>. Questions can go to the <a href="https://github.com/Nissaar/photo-sweep/issues">issue tracker</a>.</p>
+</div>
+</main>
+<footer><div class="wrap"><a href="/">Photo Sweep</a> · made by <a href="https://www.mgopee.me">Nissaar Gopee</a></div></footer>
+</body>
+</html>
