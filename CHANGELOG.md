@@ -4,6 +4,11 @@ Short notes on what changed for people using Photo Sweep. The newest version goe
 first, and its section is what the release page and the in-app "What's new" show.
 Android has its own, in `fastlane/metadata/android/en-US/changelogs/`.
 
+## [1.0.7] - 2026-12-16
+
+- Works with Nextcloud 35.
+- No other changes: everything behaves as in 1.0.6.
+
 ## [1.0.6] - 2026-10-20
 
 - Undo now sits between Delete and Keep, with the photo's name and folder, so you can

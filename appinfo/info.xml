@@ -27,7 +27,7 @@ modification time when it is not, so it works on any install.
 A companion Android app talks to this app over its REST API, so you can do the same
 review from your phone.
 	]]></description>
-	<version>1.0.6</version>
+	<version>1.0.7</version>
 	<licence>agpl</licence>
 	<author mail="mushir.gopee@aqr8.fr">Nissaar</author>
 	<namespace>PhotoSweep</namespace>
@@ -52,7 +52,7 @@ review from your phone.
 	<screenshot>https://raw.githubusercontent.com/Nissaar/photo-sweep/main/screenshots/months.jpg</screenshot>
 	<dependencies>
 		<php min-version="8.1"/>
-		<nextcloud min-version="31" max-version="34"/>
+		<nextcloud min-version="31" max-version="35"/>
 	</dependencies>
 	<background-jobs>
 		<job>OCA\PhotoSweep\BackgroundJob\IndexJob</job>

@@ -73,7 +73,7 @@ which the app tells you per photo.
 
 ## Requirements
 
-- Nextcloud 31 – 34
+- Nextcloud 31 – 35
 - PHP 8.1 or newer
 - `files_trashbin` (shipped and enabled by default) if you want deletions to be
   recoverable

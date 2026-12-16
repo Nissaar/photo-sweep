@@ -126,7 +126,7 @@ The tag has to be exactly `v` and three plain numbers (`v1.0.1`, not `v1.0.1-rc1
 The workflow then checks it against `info.xml` (a mismatch fails the build rather
 than shipping a mislabelled release), builds the frontend and assembles the package.
 In parallel it runs the whole of CI against the tag, including the acceptance runs
-on real Nextcloud 31 and 34, and nothing is signed until all of that passes.
+on real Nextcloud 31 and 35, and nothing is signed until all of that passes.
 
 Signing and publishing happen in a second job, the only one that sees the secrets.
 It runs no npm or composer at all: it signs the package's contents with
@@ -178,6 +178,6 @@ curl --fail-with-body -X POST https://apps.nextcloud.com/api/v1/apps/releases \
 
 | Nextcloud | Status |
 |---|---|
-| 31 – 34 | Supported, declared in `info.xml` |
+| 31 – 35 | Supported, declared in `info.xml` |
 | ≤ 30 | Not supported. The app uses the FilesMetadata API and PHP 8.1 syntax. |
 
