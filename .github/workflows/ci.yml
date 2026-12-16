@@ -141,7 +141,7 @@ jobs:
       matrix:
         # Both ends of the range info.xml declares support for. Anything in between
         # that breaks will almost always break one of these too.
-        nextcloud: ['31', '34']
+        nextcloud: ['31', '35']
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

@@ -113,7 +113,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  # Every CI job, the acceptance runs against real Nextcloud 31 and 34 included. A tag
+  # Every CI job, the acceptance runs against real Nextcloud 31 and 35 included. A tag
   # on a commit that fails them is not signed or published.
   ci:
     name: CI

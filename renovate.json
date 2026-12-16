@@ -88,7 +88,7 @@
       "allowedVersions": "<2.4.20"
     },
     {
-      "description": "nextcloud/ocp major follows the supported Nextcloud range (31-34, see appinfo/info.xml and the CI matrix). Bump deliberately when that range changes.",
+      "description": "nextcloud/ocp major follows the supported Nextcloud range (31-35, see appinfo/info.xml and the CI matrix). Bump deliberately when that range changes.",
       "matchPackageNames": [
         "nextcloud/ocp"
       ],
