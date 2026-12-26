@@ -135,5 +135,15 @@
   ],
   "constraints": {
     "npm": "^10"
+  },
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": [
+      "security"
+    ],
+    "schedule": [
+      "at any time"
+    ]
   }
 }
